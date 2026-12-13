@@ -169,7 +169,13 @@ Requirements live in the spec of their area; IDs are unchanged by the split.
 | [gate-quality.md](gate-quality.md) | Gate, quality: what a generator must bring (license, tests, README, tags) and the checks of its output against schemas and a kube-apiserver | QA |
 | [publishing.md](publishing.md) | Publishing; Incident response | INC, PUB |
 | [consumers.md](consumers.md) | Consumers | CON |
-| [catalog.md](catalog.md) | Catalog | CAT |
+| [catalog-site.md](catalog-site.md) | Catalog, site, build and data: how the site is built from the index and deployed, its URLs, its CSP, the page counter, tags and glossary, `llms.txt` and the Markdown variants, and the links of the footer | CAT |
+| [catalog-titles.md](catalog-titles.md) | Catalog, titles and search queries: titles, descriptions and headings, the search queries a page is written for, and IndexNow | CAT |
+| [catalog-checks.md](catalog-checks.md) | Catalog, dates and checks of the built site: the dates of a page, and what every built page must pass: links, sitemap, structured data, headings, loaded files | CAT |
+| [catalog-generators.md](catalog-generators.md) | Catalog, generators and compatibility: the card and the page of a generator, its versions, and which version fits which upstream release | CAT |
+| [catalog-overviews.md](catalog-overviews.md) | Catalog, kinds, tags, requests, statistics and image reports: the pages that list something over all generators and recipes: `/kinds/`, `/tags/`, `/wanted/`, `/stats/`, `/security/` | CAT, DEC-30 |
+| [catalog-recipes.md](catalog-recipes.md) | Catalog, recipe pages: `/recipes/`, the page of a recipe and its source, and the fields of `catalog.json` for recipes | CAT, AC-47 |
+| [catalog.md](catalog.md) | Catalog, the rest: guides and quickstart, blog and stacks, visual identity, page types and layout, start page, harbour figure | CAT, AC-50 |
 | [legal.md](legal.md) | Legal | LEG |
 | [recipes.md](recipes.md) | Recipes: registration, gate, artifact and index | REC |
 | [kapitan-next.md](kapitan-next.md) | The kadet-hub/kapitan `next` build and its image | NXT |
@@ -209,7 +215,7 @@ cover none of the changed files.
   |---|---|---|
   | `gate-selftest` | `selftest.yml` | `sandbox/`, `scan/`, `gate/`, `policy/`, `consumer/unpack.py`, `tests/selftest`, `tests/samples/`, actions `setup-gate`, `setup-check`, `setup-gvisor`, `setup-kind` |
   | `consumer-selftest` | `consumer-selftest.yml` | `consumer/`, `sandbox/`, `gate/fetch_tree.py`, `policy/output/`, `policy/binaries.txt`, `tests/consumer-selftest`, `tests/consumers/`, actions `setup-gvisor`, `compile-diff` (CD-2) |
-  | `catalog-tests` | `catalog-tests.yml` | `catalog/`, `policy/tags.yaml`, `docs/consumers.md` (CAT-34d), `README.md` (LEG-4, CAT-56), `NOTICE` (CAT-78), `docs/specs/harbour/` (CAT-69g), action `setup-hugo` |
+  | `catalog-tests` | `catalog-tests.yml` | `catalog/`, `policy/tags.yaml`, `docs/consumers.md` (CAT-34d), `README.md` (LEG-4, CAT-56), `NOTICE` (CAT-78), `docs/specs/harbour/` (CAT-69g), `docs/specs/catalog-titles.md` (CAT-11f), action `setup-hugo` |
   | `release-tests` | `release-tests.yml` | `release/` |
   | `workflow-lint` | `workflows.yml` | `.github/`, `sandbox/Dockerfile`, `tests/workflow-policy` |
   | `checksum-pins` | `checksum-pins.yml` | `sandbox/Dockerfile`, `sandbox/gitlab-ci.yml`, `tests/checksum-pins`, actions `setup-gvisor`, `setup-kind`; pull requests from `renovate/` branches only (REG-7) |
